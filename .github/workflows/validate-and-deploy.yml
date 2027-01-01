@@ -436,7 +436,7 @@ jobs:
           sed -i 's|href="/impact-relay/"|href="/Impact-Relay/"|g' index.html
           grep -q 'href="/Impact-Relay/"' index.html
           echo "Rewrote base href for GitHub Pages project site."
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5
         if: steps.pages.outputs.skip != 'true'
         with:
           path: .
